@@ -1,0 +1,197 @@
+site_name: Splinterlore
+site_url: ${SITE_URL}
+repo_url: https://github.com/steem-monsters/docs
+repo_name: steem-monsters/docs
+edit_uri: https://github.com/steem-monsters/docs/edit/main/docs/
+
+nav:
+  - The World:
+      - Timeline:
+          - Rebellion:
+              - Interdiction of Icewall Bay: the-world/timeline/rebellion/interdiction-of-icewall-bay.md
+              - Uprising in Solace: the-world/timeline/rebellion/uprising-in-solace.md
+              - Vile and Violence: the-world/timeline/rebellion/vile-and-violence.md
+              - Siege of Solace: the-world/timeline/rebellion/siege-of-solace.md
+              - Anarchy in the Northeast: the-world/timeline/rebellion/anarchy-in-the-northeast.md
+              - No Half Measures: the-world/timeline/rebellion/no-half-measures.md
+              - A Beautiful Death: the-world/timeline/rebellion/a-beautiful-death.md
+              - Fairies and Firebombs: the-world/timeline/rebellion/fairies-and-firebombs.md
+              - Tip of the Scales: the-world/timeline/rebellion/tip-of-the-scales.md
+      - Praetoria:
+          - Praetoria: the-world/praetoria.md
+          - Broken Lands: the-world/praetoria/broken-lands.md
+          - Central Fire: the-world/praetoria/central-fire.md
+          - Great Lowlands: the-world/praetoria/great-lowlands.md
+          - Land of Prosperity: the-world/praetoria/land-of-prosperity.md
+          - Pristine Northwest: the-world/praetoria/pristine-northwest.md
+          - Shimmering Coasts: the-world/praetoria/shimmering-coasts.md
+          - Wild Northeast: the-world/praetoria/wild-northeast.md
+          - The Deep: the-world/praetoria/the-deep.md
+      - Planes of Existence: the-world/planes-of-existence.md
+  - The People:
+      - Kinds & Bloodlines:
+          - Kinds & Bloodlines: the-people/kinds-and-bloodlines.md
+          - Beastborn:
+              - Beastborn: the-people/kinds-and-bloodlines/beastborn.md
+              - Avians: the-people/kinds-and-bloodlines/beastborn/avians.md
+              - Canisans: the-people/kinds-and-bloodlines/beastborn/canisans.md
+              - Feliforms: the-people/kinds-and-bloodlines/beastborn/feliforms.md
+              - Llamataur: the-people/kinds-and-bloodlines/beastborn/llamataur.md
+              - Minotaur: the-people/kinds-and-bloodlines/beastborn/minotaur.md
+              - Rodentians: the-people/kinds-and-bloodlines/beastborn/rodentians.md
+              - Saurians: the-people/kinds-and-bloodlines/beastborn/saurians.md
+              - Skitterkin: the-people/kinds-and-bloodlines/beastborn/skitterkin.md
+              - Suidae: the-people/kinds-and-bloodlines/beastborn/suidae.md
+              - Tideborn: the-people/kinds-and-bloodlines/beastborn/tideborn.md
+              - Tortisians: the-people/kinds-and-bloodlines/beastborn/tortisians.md
+              - Ulund: the-people/kinds-and-bloodlines/beastborn/ulund.md
+          - Colossals:
+              - Colossals: the-people/kinds-and-bloodlines/colossals.md
+              - Bruteborn: the-people/kinds-and-bloodlines/colossals/bruteborn.md
+              - Giants: the-people/kinds-and-bloodlines/colossals/giants.md
+          - Demifolk:
+              - Demifolk: the-people/kinds-and-bloodlines/demifolk.md
+              - Dwarves: the-people/kinds-and-bloodlines/demifolk/dwarves.md
+              - Gnomes: the-people/kinds-and-bloodlines/demifolk/gnomes.md
+              - Halflings: the-people/kinds-and-bloodlines/demifolk/halflings.md
+          - Draconics:
+              - Draconics: the-people/kinds-and-bloodlines/draconics.md
+              - Drakoshans: the-people/kinds-and-bloodlines/draconics/drakoshans.md
+              - Dragons: the-people/kinds-and-bloodlines/draconics/dragons.md
+              - Dragonkin: the-people/kinds-and-bloodlines/draconics/dragonkin.md
+          - Extraplanars:
+              - Extraplanars: the-people/kinds-and-bloodlines/extraplanars.md
+              - Celestials: the-people/kinds-and-bloodlines/extraplanars/celestials.md
+              - Djinn: the-people/kinds-and-bloodlines/extraplanars/djinn.md
+              - Elementals: the-people/kinds-and-bloodlines/extraplanars/elementals.md
+              - Fiends: the-people/kinds-and-bloodlines/extraplanars/fiends.md
+          - Feyfolk:
+              - Feyfolk: the-people/kinds-and-bloodlines/feyfolk.md
+              - Elves: the-people/kinds-and-bloodlines/feyfolk/elves.md
+              - Fey: the-people/kinds-and-bloodlines/feyfolk/fey.md
+          - Forged:
+              - Forged: the-people/kinds-and-bloodlines/forged.md
+              - Divine Constructs: the-people/kinds-and-bloodlines/forged/divine-constructs.md
+              - Golems: the-people/kinds-and-bloodlines/forged/golems.md
+          - Goblinoids:
+              - Goblinoids: the-people/kinds-and-bloodlines/goblinoids.md
+              - Goblins: the-people/kinds-and-bloodlines/goblinoids/goblins.md
+              - Orcs: the-people/kinds-and-bloodlines/goblinoids/orcs.md
+          - Primes:
+              - Primes: the-people/kinds-and-bloodlines/primes.md
+              - Humans: the-people/kinds-and-bloodlines/primes/humans.md
+              - Materrans: the-people/kinds-and-bloodlines/primes/materrans.md
+          - Verdants:
+              - Verdants: the-people/kinds-and-bloodlines/verdants.md
+              - Fungoids: the-people/kinds-and-bloodlines/verdants/fungoids.md
+              - Treefolk: the-people/kinds-and-bloodlines/verdants/treefolk.md
+          - Wild:
+              - Wild: the-people/kinds-and-bloodlines/wild.md
+              - Chimeric Beasts: the-people/kinds-and-bloodlines/wild/chimeric-beasts.md
+              - Plants: the-people/kinds-and-bloodlines/wild/plants.md
+              - Mundane Beasts: the-people/kinds-and-bloodlines/wild/mundane-beasts.md
+          - Transformed:
+              - Transformed: the-people/kinds-and-bloodlines/transformed.md
+              - Awakened Beasts: the-people/kinds-and-bloodlines/transformed/awakened-beasts.md
+              - Corrupted: the-people/kinds-and-bloodlines/transformed/corrupted.md
+              - Dhampirs: the-people/kinds-and-bloodlines/transformed/dhampirs.md
+              - Lycanthropes: the-people/kinds-and-bloodlines/transformed/lycanthropes.md
+              - Undead: the-people/kinds-and-bloodlines/transformed/undead.md
+      - Splinters:
+          - Splinters: the-people/splinters.md
+          - Minor Splinters: the-people/splinters/minor-splinters.md
+          - Alcantari: the-people/splinters/alcantari.md
+          - Anyu: the-people/splinters/anyu.md
+          - Belurocian Empire: the-people/splinters/belurocian-empire.md
+          - Canicush: the-people/splinters/canicush.md
+          - Chaos Empire: the-people/splinters/chaos-empire.md
+          - Dark Eternals: the-people/splinters/dark-eternals.md
+          - Drybone Anarchists: the-people/splinters/drybone-anarchists.md
+          - Duratuk Nation: the-people/splinters/duratuk-nation.md
+          - Kingdom of Duskforge: the-people/splinters/kingdom-of-duskforge.md
+          - Feranon: the-people/splinters/feranon.md
+          - Ferexian Empire: the-people/splinters/ferexian-empire.md
+          - Republic of Fireboro: the-people/splinters/republic-of-fireboro.md
+          - Gaeltland: the-people/splinters/gaeltland.md
+          - Gloridax Empire: the-people/splinters/gloridax-empire.md
+          - Gobson Family: the-people/splinters/gobson-family.md
+          - Kingdom of Grimbardun: the-people/splinters/kingdom-of-grimbardun.md
+          - Incaendium: the-people/splinters/incaendium.md
+          - Kingdom of Khymia: the-people/splinters/kingdom-of-khymia.md
+          - Kingdom of Lyveria: the-people/splinters/kingdom-of-lyveria.md
+          - Mangurun: the-people/splinters/mangurun.md
+          - Kingdom of Mar Toren: the-people/splinters/kingdom-of-mar-toren.md
+          - Mox Confederation: the-people/splinters/mox-confederation.md
+          - Panopia: the-people/splinters/panopia.md
+          - Pimniq: the-people/splinters/pimniq.md
+          - Riftwatchers: the-people/splinters/riftwatchers.md
+          - Sha'ignas: the-people/splinters/shaignas.md
+          - Skegmire: the-people/splinters/skegmire.md
+          - Sskah Den: the-people/splinters/sskah-den.md
+          - Kingdom of Thanaloria: the-people/splinters/kingdom-of-thanaloria.md
+          - Thunderhoof Nation: the-people/splinters/thunderhoof-nation.md
+          - Ulundin: the-people/splinters/ulundin.md
+      - Pantheon:
+          - Pantheon: the-people/pantheon.md
+          - Mitreyya: the-people/pantheon/mitreyya.md
+          - Ugnash: the-people/pantheon/ugnash.md
+      - Holidays: the-people/holidays.md
+  - The Magic:
+      - Arena Games: the-magic/arena-games.md
+      - Mana and the Elements: the-magic/mana-and-the-elements.md
+  - The Stories:
+      - Tome of Chaos: https://peakd.com/hive-13323/@splinterlands/tome-of-chaos-the-collection
+      - Encyclopedia of the Splinters: the-stories/encyclopedia-of-the-splinters.md
+
+theme:
+  name: material
+  variant: modern
+  favicon: "https://d36mxiodymuqjm.cloudfront.net/docs/images/lore/lore-favicon.png"
+  logo: "https://d36mxiodymuqjm.cloudfront.net/docs/images/lore/lore-favicon.png"
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tracking
+    - search.highlight
+    - content.action.edit
+    - search.share
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/lore-social-icons.css
+
+markdown_extensions:
+  - codehilite:
+      guess_lang: false
+  - toc:
+      permalink: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/twitter
+      link: https://x.com/splinterlands
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/splinterlands
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/splinterlandsHQ
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/officialsplinterlands/
+    - icon: fontawesome/brands/hive
+      link: https://peakd.com/@splinterlands
